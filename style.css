@@ -1,0 +1,27 @@
+body {
+    background: linear-gradient(to right, #ffe8de, #f4fff6, rgb(219, 254, 255));
+    min-height: 100vh;
+    margin: 0; 
+}
+
+h1 {
+    font-family:"Indie Flower", cursive;
+    font-size: 50px;
+    font-weight: 600;
+    padding: 2px;
+    margin-left: 15px;
+    margin-top: -3px;
+}
+
+.app-container {
+    display: grid;
+    grid-template-columns: 1fr 4fr; 
+    gap: 10px; 
+    border-radius: 12px;
+    padding: 20px; 
+}
+
+.sidebar {
+    background: red; 
+    min-height: 400px; 
+}
